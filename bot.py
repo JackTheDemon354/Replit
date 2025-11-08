@@ -9,7 +9,7 @@ from keep_alive import keep_alive # <-- Import the 24/7 hosting utility
 # ⚠️ CONFIGURATION: REPLACE THIS VALUE ⚠️
 # ==============================================================================
 # 1. The Channel ID where admin tickets will be sent (e.g., your #logging channel)
-LOGGING_CHANNEL_ID = 123456789012345678 
+LOGGING_CHANNEL_ID = 1412734675709071463
 
 # 2. BOT_TOKEN is loaded securely from Replit's secrets tool using os.environ.get()
 BOT_TOKEN = os.environ.get("DISCORD_BOT_TOKEN") 
@@ -156,4 +156,5 @@ if __name__ == "__main__":
     if BOT_TOKEN:
         bot.run(BOT_TOKEN)
     else:
+
         print("ERROR: DISCORD_BOT_TOKEN environment variable not set. Please set it in Replit Secrets.")
